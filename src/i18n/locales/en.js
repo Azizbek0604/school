@@ -242,6 +242,7 @@ export default {
         ['Registon learning centre, Shahriston branch (Tashkent)', 'April 2024 — April 2025'],
         ['IPEC learning centre', 'May 2022 — September 2023'],
       ],
+      r: 'English teacher',
     },
     {
       n: 'Ziyoda Obidjonova',
@@ -251,33 +252,36 @@ export default {
         ['Noor School', 'September 2025 — present'],
         ['Everest', 'March 2023 — May 2024'],
       ],
+      r: 'English teacher',
     },
     {
       n: 'Feruza Murodova',
       s: 'Mathematics',
       b: [
         'A pure mathematics specialist. Graduated from Namangan State University in 2023 and has been teaching at school since 2021.',
-        'At Noor School she first worked as a maths teacher and is now Deputy Director for Spiritual and Educational Affairs.',
+        'At Noor School she first worked as a maths teacher and is now head of spiritual and educational affairs.',
       ],
       e: 'Namangan State University (2023)',
       work: [
         [
-          'Noor School — maths teacher, then Deputy Director for Spiritual and Educational Affairs',
+          'Noor School — maths teacher, then head of spiritual and educational affairs',
           '2026–2027 school year',
         ],
         ['School No. 11', '2025 (3 months)'],
         ['School No. 1, Mingbuloq district', '2021–2024'],
       ],
       spec: 'Mathematics (pure mathematics)',
+      r: 'Mathematics teacher',
     },
     {
       n: 'Firdavs Odilov',
-      s: 'Tutor',
-      b: 'A tutor in the Noor School teaching team, working at our school since November 2025.',
+      s: 'English',
+      b: 'English teacher at Noor School, working at our school since November 2025.',
       work: [
-        ['Noor School — tutor', 'November 2025 — present'],
+        ['Noor School — English teacher', 'November 2025 — present'],
         ['StartUp learning centre', 'August 2025 — present'],
       ],
+      r: 'English teacher',
     },
     {
       n: 'Shaxloxon Nazaraliyeva',
@@ -298,6 +302,7 @@ export default {
         ['IPEC learning centre — language instructor', '2021–2025'],
       ],
       spec: 'Foreign language and literature',
+      r: 'English teacher',
     },
     {
       n: 'O‘tkirbek Raximjonov',
@@ -313,6 +318,7 @@ export default {
         ['School No. 6, Turakurgan district', '2021 — present'],
         ['School No. 52, Turakurgan district', '2020–2021'],
       ],
+      r: 'Mathematics teacher',
     },
     {
       n: 'Barno Raxmanova',
@@ -331,6 +337,7 @@ export default {
         ['Mingbuloq Pedagogical College', '2008–2017'],
       ],
       spec: 'Primary education',
+      r: 'Primary school teacher',
     },
     {
       n: 'Abdulhamid Ortiqboyev',
@@ -350,12 +357,14 @@ export default {
         ['School No. 28, Turakurgan district', '2023–2026'],
       ],
       spec: 'National ideology, foundations of spirituality and law education',
+      r: 'History teacher',
     },
     {
       n: 'Xasanboy Yo‘lbarsov',
       s: 'Mathematics and computer science',
       b: 'A mathematics and computer science specialist, currently studying at Kokand State University (2023–2027).',
       e: 'Kokand State University, Mathematics and Computer Science (2023–2027, in progress)',
+      r: 'Mathematics and computer science teacher',
     },
     {
       n: 'Baxtiyorxon Qoraxonov',
@@ -370,6 +379,7 @@ export default {
         ['Ziyokor learning centre — teacher preparing students for specialised schools', '2022 — present'],
       ],
       spec: 'Mathematician, mathematics teacher',
+      r: 'Mathematics teacher',
     },
     {
       n: 'Sardorbek Muxammadaminov',
@@ -385,6 +395,7 @@ export default {
         ['School No. 7, Namangan city', '2025–2026'],
         ['School No. 20, Toshloq district, Fergana region', '2024–2025'],
       ],
+      r: 'Chemistry teacher',
     },
     {
       n: 'Jahongir Jongishaliyev',
@@ -399,28 +410,31 @@ export default {
         ['Noor School — mathematics teacher', '2026 — present'],
         ['Smart Education learning centre, Namangan district', '2024 — present'],
       ],
+      r: 'Mathematics teacher',
     },
     {
       n: 'Roza Mustafina',
       s: 'Russian language and literature',
       b: [
         'A Russian language and literature teacher working in education since 1991; formerly head of department at a college.',
-        'Working at Noor School since 2025 as the school manager.',
+        'Working at Noor School since 2025 as the head of social sciences methodology.',
       ],
       e: 'Namangan State Pedagogical University, Russian Language and Literature (1984–1991)',
       work: [
-        ['Noor School — school manager', '2025 — present'],
+        ['Noor School — head of social sciences methodology', '2025 — present'],
         ['College of Agriculture and Water Management — Russian teacher, head of department', '1999–2004'],
         ['“Young Technicians” centre, Namangan — methodologist', ''],
         ['Kosonsoy Pedagogical School — Russian language and literature teacher', '1991–1993'],
       ],
+      r: 'Russian language and literature teacher',
     },
     {
       n: 'Shohjahon Inomiddinov',
       s: '',
       b: 'Studied at Eiropas Tālmācības augstskola (Latvia). Part of the Noor School team since August 2026.',
       e: 'Eiropas Tālmācības augstskola, Latvia (2016–2020)',
-      work: [['Noor School', 'August 2026 — present']],
+      work: [['Noor School — organisational affairs manager', 'August 2026 — present']],
+      r: 'Organisational affairs manager',
     },
     {
       n: 'Fayzixon Abdullayeva',
@@ -438,6 +452,7 @@ export default {
         ['School No. 39', '2013–2014'],
       ],
       spec: 'Primary education',
+      r: 'Primary school teacher',
     },
   ],
   news: [
@@ -1019,17 +1034,17 @@ export default {
     },
     {
       n: 'Zulayho Rahmonova',
-      r: 'Deputy Director for Academic Affairs',
+      r: 'Academic affairs manager',
       slot: 'adm1',
     },
     {
       n: 'Roza Mustafina',
-      r: 'School manager',
+      r: 'Head of social sciences methodology',
       slot: 'adm2',
     },
     {
       n: 'Feruza Murodova',
-      r: 'Deputy Director for Spiritual and Educational Affairs',
+      r: 'Head of spiritual and educational affairs',
       slot: 't2',
     },
   ],

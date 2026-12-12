@@ -24,7 +24,7 @@ export function TeacherGrid({ ids }) {
             <Media slot={`t${i}`} hint={t.n} nolabel />
             <span className="tch-cap">
               <b>{t.n}</b>
-              {t.s && <span>{t.s}</span>}
+              {(t.r || t.s) && <span>{t.r || t.s}</span>}
               <em>
                 {L.teachers.more} <span aria-hidden="true">→</span>
               </em>

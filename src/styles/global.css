@@ -5011,3 +5011,25 @@ body {
 .cbox-tel:hover b {
   color: var(--green);
 }
+
+/* telefonda ustoz kartasi: uzun lavozim yozuvi yuzni yopmasin */
+@media (max-width: 520px) {
+  .tch .media {
+    aspect-ratio: 2/3;
+  }
+  .tch-cap {
+    gap: 2px;
+    padding: 12px 12px 12px;
+  }
+  .tch-cap b {
+    font-size: 15px;
+  }
+  .tch-cap > span {
+    font-size: 12px;
+    line-height: 1.3;
+  }
+  .tch-cap em {
+    margin-top: 4px;
+    font-size: 12px;
+  }
+}

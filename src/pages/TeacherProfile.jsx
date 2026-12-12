@@ -36,9 +36,9 @@ export default function TeacherProfile() {
         </div>
         <Reveal className="tp-body" stagger={0.06}>
           <h1 data-rv>{t.n}</h1>
-          {t.s && (
+          {(t.r || t.s) && (
             <p className="tp-subject" data-rv>
-              {t.s}
+              {t.r || t.s}
             </p>
           )}
           {bio.map((p, k) => (

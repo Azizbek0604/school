@@ -246,6 +246,7 @@ export default {
         ['Registon o‘quv markazi, Shahriston filiali (Toshkent)', '2024-yil aprel — 2025-yil aprel'],
         ['IPEC o‘quv markazi', '2022-yil may — 2023-yil sentabr'],
       ],
+      r: 'Ingliz tili o‘qituvchisi',
     },
     {
       n: 'Obidjonova Ziyoda',
@@ -255,33 +256,36 @@ export default {
         ['Noor School', '2025-yil sentabr — hozirgacha'],
         ['Everest', '2023-yil mart — 2024-yil may'],
       ],
+      r: 'Ingliz tili o‘qituvchisi',
     },
     {
       n: 'Murodova Feruza',
       s: 'Matematika',
       b: [
         'Sof matematika mutaxassisi. Namangan davlat universitetini 2023-yilda tamomlagan, 2021-yildan beri maktabda dars beradi.',
-        'Noor School’da avval matematika o‘qituvchisi bo‘lib ishlagan, hozir ma’naviy-ma’rifiy ishlar bo‘yicha direktor o‘rinbosari.',
+        'Noor School’da avval matematika o‘qituvchisi bo‘lib ishlagan, hozir ma’naviy va ma’rifiy ishlarni boshqaruvchi.',
       ],
       e: 'Namangan davlat universiteti (2023)',
       work: [
         [
-          'Noor School — matematika o‘qituvchisi, so‘ng ma’naviy-ma’rifiy ishlar bo‘yicha direktor o‘rinbosari',
+          'Noor School — matematika o‘qituvchisi, so‘ng ma’naviy va ma’rifiy ishlarni boshqaruvchi',
           '2026–2027 o‘quv yili',
         ],
         ['11-sonli maktab', '2025-yil (3 oy)'],
         ['Mingbuloq tumani 1-sonli maktab', '2021–2024'],
       ],
       spec: 'Matematika (sof matematika)',
+      r: 'Matematika o‘qituvchisi',
     },
     {
       n: 'Odilov Firdavs',
-      s: 'Tarbiyachi',
-      b: 'Noor School o‘qituvchilar jamoasida tarbiyachi. 2025-yil noyabridan maktabimizda ishlaydi.',
+      s: 'Ingliz tili',
+      b: 'Noor School’da ingliz tili o‘qituvchisi. 2025-yil noyabridan maktabimizda ishlaydi.',
       work: [
-        ['Noor School — tarbiyachi', '2025-yil noyabr — hozirgacha'],
+        ['Noor School — ingliz tili o‘qituvchisi', '2025-yil noyabr — hozirgacha'],
         ['StartUp o‘quv markazi', '2025-yil avgust — hozirgacha'],
       ],
+      r: 'Ingliz tili o‘qituvchisi',
     },
     {
       n: 'Nazaraliyeva Shaxloxon',
@@ -302,6 +306,7 @@ export default {
         ['IPEC o‘quv markazi — til o‘rgatuvchi', '2021–2025'],
       ],
       spec: 'Xorijiy til va adabiyoti',
+      r: 'Ingliz tili o‘qituvchisi',
     },
     {
       n: 'Raximjonov O‘tkirbek',
@@ -317,6 +322,7 @@ export default {
         ['To‘raqo‘rg‘on tumani 6-maktab', '2021 — hozirgacha'],
         ['To‘raqo‘rg‘on tumani 52-maktab', '2020–2021'],
       ],
+      r: 'Matematika o‘qituvchisi',
     },
     {
       n: 'Raxmanova Barno',
@@ -335,6 +341,7 @@ export default {
         ['Mingbuloq pedagogika kolleji', '2008–2017'],
       ],
       spec: 'Boshlang‘ich ta’lim',
+      r: 'Boshlang‘ich sinf o‘qituvchisi',
     },
     {
       n: 'Ortiqboyev Abdulhamid',
@@ -351,12 +358,14 @@ export default {
         ['To‘raqo‘rg‘on tumani 28-maktab', '2023–2026'],
       ],
       spec: 'Milliy g‘oya, ma’naviyat asoslari va huquq ta’limi',
+      r: 'Tarix o‘qituvchisi',
     },
     {
       n: 'Yo‘lbarsov Xasanboy',
       s: 'Matematika va informatika',
       b: 'Matematika va informatika mutaxassisi. Qo‘qon davlat universitetida tahsil olmoqda (2023–2027).',
       e: 'Qo‘qon davlat universiteti, matematika va informatika (2023–2027, tahsil olmoqda)',
+      r: 'Matematika va informatika o‘qituvchisi',
     },
     {
       n: 'Qoraxonov Baxtiyorxon',
@@ -369,6 +378,7 @@ export default {
       e: 'Namangan davlat universiteti (2024)',
       work: [['Ziyokor o‘quv markazi — maxsus maktablarga tayyorlov o‘qituvchisi', '2022 — hozirgacha']],
       spec: 'Matematik, matematika o‘qituvchisi',
+      r: 'Matematika o‘qituvchisi',
     },
     {
       n: 'Muxammadaminov Sardorbek',
@@ -384,6 +394,7 @@ export default {
         ['Namangan shahar 7-sonli maktab', '2025–2026'],
         ['Farg‘ona viloyati Toshloq tumani 20-sonli maktab', '2024–2025'],
       ],
+      r: 'Kimyo o‘qituvchisi',
     },
     {
       n: 'Jongishaliyev Jahongir',
@@ -398,17 +409,18 @@ export default {
         ['Noor School — matematika o‘qituvchisi', '2026 — hozirgacha'],
         ['Namangan tumani Smart Education o‘quv markazi', '2024 — hozirgacha'],
       ],
+      r: 'Matematika o‘qituvchisi',
     },
     {
       n: 'Mustafina Roza',
       s: 'Rus tili va adabiyoti',
       b: [
         'Rus tili va adabiyoti o‘qituvchisi, 1991-yildan beri pedagogik faoliyat olib boradi. Kollejda kafedra mudiri bo‘lib ishlagan.',
-        '2025-yildan Noor School’da faoliyat yuritadi, maktab menejeri.',
+        '2025-yildan Noor School’da faoliyat yuritadi, ijtimoiy fanlar bo‘yicha metodik rahbar.',
       ],
       e: 'Namangan davlat pedagogika universiteti, rus tili va adabiyoti (1984–1991)',
       work: [
-        ['Noor School — maktab menejeri', '2025 — hozirgacha'],
+        ['Noor School — ijtimoiy fanlar bo‘yicha metodik rahbar', '2025 — hozirgacha'],
         [
           'Qishloq va suv xo‘jaligi kolleji — rus tili va adabiyoti o‘qituvchisi, kafedra mudiri',
           '1999–2004',
@@ -416,13 +428,15 @@ export default {
         ['Namangan shahar «Yosh texniklar» markazi — metodist', ''],
         ['Kosonsoy pedagogika bilim yurti — rus tili va adabiyoti o‘qituvchisi', '1991–1993'],
       ],
+      r: 'Rus tili va adabiyoti o‘qituvchisi',
     },
     {
       n: 'Inomiddinov Shohjahon',
       s: '',
       b: 'Eiropas Tālmācības augstskola (Latviya) oliy ta’lim muassasasida tahsil olgan. 2026-yil avgustidan Noor School jamoasida.',
       e: 'Eiropas Tālmācības augstskola, Latviya (2016–2020)',
-      work: [['Noor School', '2026-yil avgust — hozirgacha']],
+      work: [['Noor School — tashkiliy ishlar bo‘yicha menejer', '2026-yil avgust — hozirgacha']],
+      r: 'Tashkiliy ishlar bo‘yicha menejer',
     },
     {
       n: 'Abdullayeva Fayzixon',
@@ -440,6 +454,7 @@ export default {
         ['39-maktab', '2013–2014'],
       ],
       spec: 'Boshlang‘ich ta’lim',
+      r: 'Boshlang‘ich sinf o‘qituvchisi',
     },
   ],
   news: [
@@ -1032,17 +1047,17 @@ export default {
     },
     {
       n: 'Rahmonova Zulayho',
-      r: 'O‘quv ishlari bo‘yicha direktor o‘rinbosari',
+      r: 'O‘quv ishlari bo‘yicha menejer',
       slot: 'adm1',
     },
     {
       n: 'Mustafina Roza',
-      r: 'Maktab menejeri',
+      r: 'Ijtimoiy fanlar bo‘yicha metodik rahbar',
       slot: 'adm2',
     },
     {
       n: 'Murodova Feruza',
-      r: 'Ma’naviy-ma’rifiy ishlar bo‘yicha direktor o‘rinbosari',
+      r: 'Ma’naviy va ma’rifiy ishlarni boshqaruvchi',
       slot: 't2',
     },
   ],
