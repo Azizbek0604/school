@@ -1,4 +1,4 @@
-import { forwardRef, useEffect, useState } from 'react'
+import { forwardRef, useEffect, useRef, useState } from 'react'
 import { useApp } from '../lib/store'
 import { useL } from '../i18n'
 import { MEDIA } from '../data/media'
@@ -27,6 +27,39 @@ const Cam = () => (
     <path d="M8 6l2-3h4l2 3" />
   </svg>
 )
+/**
+ * Ovozsiz fon video: ekranga kirgandagina yuklanadi va o'ynaydi, chiqqanda to'xtaydi.
+ * Sahifadagi barcha videolar birdaniga yuklanmaydi — sayt tezroq ochiladi.
+ */
+function AutoVideo({ src, eager, onError }) {
+  const ref = useRef(null)
+  useEffect(() => {
+    const v = ref.current
+    if (!v || eager || !('IntersectionObserver' in window)) return undefined
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) v.play().catch(() => {})
+        else v.pause()
+      },
+      { rootMargin: '200px' },
+    )
+    io.observe(v)
+    return () => io.disconnect()
+  }, [eager, src])
+  return (
+    <video
+      ref={ref}
+      src={src}
+      autoPlay={eager}
+      muted
+      loop
+      playsInline
+      preload={eager ? 'auto' : 'none'}
+      onError={onError}
+    />
+  )
+}
+
 const isVideo = (s) => /\.(mp4|webm|mov)$/i.test(s)
 
 /**
@@ -75,15 +108,7 @@ const Media = forwardRef(function Media(
           controls ? (
             <video src={src} autoPlay controls playsInline preload="auto" onError={onError} />
           ) : (
-            <video
-              src={src}
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload={eager ? 'auto' : 'metadata'}
-              onError={onError}
-            />
+            <AutoVideo src={src} eager={eager} onError={onError} />
           )
         ) : (
           <img src={src} alt={hint} loading={eager ? 'eager' : 'lazy'} decoding="async" onError={onError} />
