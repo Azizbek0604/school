@@ -77,6 +77,18 @@ export default function Contact() {
       href: SCHOOL.instagram && `https://instagram.com/${SCHOOL.instagram}`,
       ltr: true,
     },
+    ...(SCHOOL.email
+      ? [
+          {
+            label: C.email[0],
+            values: [SCHOOL.email],
+            sub: C.email[1],
+            href: `mailto:${SCHOOL.email}`,
+            ltr: true,
+            wide: true,
+          },
+        ]
+      : []),
   ]
   return (
     <>
@@ -94,7 +106,7 @@ export default function Contact() {
               const Tag = b.href ? 'a' : 'div'
               return (
                 <Tag
-                  className={`cbox${b.href ? ' link' : ''}`}
+                  className={`cbox${b.href ? ' link' : ''}${b.wide ? ' cbox-wide' : ''}`}
                   data-rv
                   key={i}
                   {...(b.href

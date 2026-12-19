@@ -828,6 +828,7 @@ export default {
       ['Anonim yozish mumkin', 'Ismingizni ko‘rsatmasdan murojaat qoldiring.'],
       ['Natijasi haqida xabar', 'Taklifingiz amalga oshirilsa, sizga xabar beramiz.'],
     ],
+    email: ['Elektron pochta', 'Rasmiy murojaatlar uchun'],
   },
   forms: {
     admTitle: 'Ariza va sinov darsi',

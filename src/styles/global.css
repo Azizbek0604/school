@@ -5033,3 +5033,8 @@ body {
     font-size: 12px;
   }
 }
+
+/* Aloqa: elektron pochta kartasi butun qator bo'ylab */
+.cbox-wide {
+  grid-column: 1 / -1;
+}

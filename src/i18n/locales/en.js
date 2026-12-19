@@ -815,6 +815,7 @@ export default {
       ['You can write anonymously', 'Send a message without giving your name.'],
       ['We tell you the outcome', 'If your suggestion is put into practice, we’ll let you know.'],
     ],
+    email: ['Email', 'For official enquiries'],
   },
   forms: {
     admTitle: 'Application and trial lesson',

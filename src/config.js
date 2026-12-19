@@ -8,7 +8,7 @@ export const SCHOOL = {
   phones: ['+998 93 151 06 04', '+998 93 191 55 03'], // bir nechta raqam bo'lishi mumkin
   telegram: 'noor_school_edu', // t.me/noor_school_edu
   instagram: 'noor_school_edu', // https://instagram.com/noor_school_edu
-  email: '', // masalan: 'info@noorschool.uz'
+  email: 'direktor@noorschool.uz', // saytda ko'rinadigan maktab pochtasi
   address: '', // bo'sh bo'lsa — tarjimadagi manzil (Namangan viloyati, Mingbuloq tumani)
   /* Google Maps: xaritada "Ulashish → Xaritani joylashtirish" dagi havola (src="...") */
   mapEmbed: 'https://maps.google.com/maps?q=40.850373,71.462378&z=16&hl=uz&output=embed',

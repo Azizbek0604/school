@@ -53,6 +53,11 @@ export default function Footer() {
                 Instagram
               </a>
             )}
+            {SCHOOL.email && (
+              <a href={`mailto:${SCHOOL.email}`} dir="ltr">
+                {SCHOOL.email}
+              </a>
+            )}
             {SCHOOL.phones.map((p) => (
               <a key={p} href={telHref(p)} dir="ltr">
                 {p}
